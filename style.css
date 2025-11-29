@@ -413,17 +413,70 @@
 
 .box8 {
     display: flex;
-    
+
 }
 
 .portion_2 {
-    width: 50%;
-    height: auto;
-    margin-right: 100px;
+    margin: 20px 20px;
 }
 
 .portion_4 {
-    width: 50%;
-    height: auto;
-    margin-bottom: 10px;
+    margin: 20px 20px;
+}
+
+.box9 {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.box9 p {
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.box9 h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+
+.container5 {
+    border: solid;
+}
+
+.box10 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+
+}
+
+.box10 img {
+    margin: 15px 15px;
+}
+
+.box11 {
+    display: flex;
+    justify-content: center;
+}
+
+.box11 img {
+    margin: 15px 15px;
+}
+
+.box12 {
+    margin: 80px 80px;
+}
+
+.box12 h1 {
+    font-family: sans-serif;
+    margin-bottom: 50px;
+}
+
+.box12 p {
+    font-family: sans-serif;
+}
+
+.box12 h4 {
+    font-family: sans-serif;
+    margin-top: 30%;
 }
