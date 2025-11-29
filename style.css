@@ -1,0 +1,429 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navmenu {
+    display: flex;
+}
+
+.navmenu a {
+    padding: 5px 15px;
+    color: black;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transition: all 2s;
+}
+
+.navmenu a:hover {
+    color: rgb(253, 1, 1);
+    font-size: 120%;
+}
+
+.icons a {
+    padding: 5px 15px;
+    color: rgb(17, 16, 16);
+    font-size: 900;
+    transition: all 2s;
+}
+
+.icons a:hover {
+    color: red;
+    font-size: 130%;
+}
+
+.hero {
+    background: url(./scandinavian-interior-mockup-wall-decal-background\ 1.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: grid;
+    grid-template-columns: 1 1fr;
+    align-items: center;
+    justify-content: end;
+    padding: 1% 10%;
+}
+
+.box1 {
+    background-color: rgb(248, 232, 198);
+    width: 100%;
+    height: auto;
+    padding: 30px 30px;
+
+}
+
+.box1 h1 {
+    color: rgb(199, 132, 9);
+    font-family: sans-serif;
+    font-weight: 900;
+
+}
+
+.box2 {
+    background-color: rgba(214, 137, 36, 0.774);
+    width: 30%;
+    height: auto;
+    margin-top: 40px;
+    padding: 20px 20px;
+}
+
+.box2 h5 {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    color: black;
+    font-family: sans-serif;
+    font-weight: 900;
+    font-size: small;
+    transition: all 5s;
+}
+
+.box2 h5:hover {
+    color: rgb(19, 231, 231);
+    font-size: 130%;
+}
+
+.container2 {
+    display: grid;
+    justify-content: center;
+    padding-top: 25px;
+
+}
+
+.container2 h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.container2 p {
+    display: flex;
+    justify-content: center;
+}
+
+.images {
+    display: flex;
+    justify-content: space-around;
+}
+
+.img1 {
+    width: 30%;
+    height: 90%;
+}
+
+.img1:hover {
+    width: 35%;
+    height: 95%;
+}
+
+.img2 {
+    width: 30%;
+    height: 90%;
+}
+
+.img2:hover {
+    width: 35%;
+    height: 95%;
+}
+
+.img3 {
+    width: 30%;
+    height: 90%;
+}
+
+.img3:hover {
+    width: 35%;
+    height: 95%;
+}
+
+.box3 {
+    display: flex;
+    justify-content: space-around;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+.container3 h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+.box4 {
+    display: flex;
+    justify-content: center;
+    margin-top: 3%;
+    margin: 1% 1%;
+}
+
+.box4 img {
+    margin: 1% 1%;
+}
+
+.box4 div {
+    margin: 5px;
+}
+
+.box4 div:hover {
+    background-color: rgb(255, 166, 0);
+    transition: all 5s;
+    background-size: 50%;
+}
+
+.part_1 {
+    background-color: rgb(185, 206, 206);
+    ;
+}
+
+.part_1 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_1 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_2 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_2 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_2 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_3 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_3 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_3 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_4 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_4 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_4 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+
+.box5 {
+    display: flex;
+    justify-content: center;
+}
+
+.box5 img {
+    margin: 1% 1%;
+}
+
+.box5 div {
+    margin: 5px;
+}
+
+.box5 div:hover {
+    background-color: rgb(255, 166, 0);
+    transition: all 5s;
+}
+
+.part_5 {
+    background-color: rgb(185, 206, 206);
+    ;
+}
+
+.part_5 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_5 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_6 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_6 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_6 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_7 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_6 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_6 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_7 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_7 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_7 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.part_8 {
+    background-color: rgb(185, 206, 206);
+}
+
+.part_8 :hover {
+    border-radius: 20%;
+    font-size: 105%;
+    transition: all 5s;
+}
+
+.part_8 h1 {
+    display: flex;
+    justify-self: left;
+}
+
+.box6 {
+    border: 3px solid orange;
+    display: flex;
+    justify-self: center;
+    margin: 30px;
+    border-radius: 30%;
+    background-color: rgb(99, 59, 7);
+}
+
+.box6 h4 {
+    font-family: sans-serif;
+    padding: 10px 20px;
+    font-size: 100%;
+    color: rgb(253, 250, 250);
+
+}
+
+.box6 h4:hover {
+    font-size: 150%;
+    transition: all 4s;
+    color: rgb(2, 253, 2);
+}
+
+.container4 {
+    background-color: rgb(245, 237, 226);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    align-items: center;
+    padding: 1% 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.box7 {
+    width: 20%;
+    height: 20%;
+
+
+}
+
+.box7 h1 {
+    font-family: sans-serif;
+    font-style: normal;
+}
+
+.box7 p {
+    font-family: sans-serif;
+    padding-top: 15px;
+}
+
+.portion_1 {
+    width: 100px;
+    height: auto;
+    padding: 15px 15px;
+    margin-top: 40px;
+    background-color: rgb(182, 112, 8);
+    border-radius: 10px;
+}
+
+.portion_1:hover {
+    background-color: rgb(83, 247, 8);
+    transition: all 2s;
+    font-size: 18px;
+}
+
+.portion_1 h5 {
+    display: flex;
+    justify-self: center;
+    font-family: sans-serif;
+
+}
+
+
+.box8 {
+    display: flex;
+    
+}
+
+.portion_2 {
+    width: 50%;
+    height: auto;
+    margin-right: 100px;
+}
+
+.portion_4 {
+    width: 50%;
+    height: auto;
+    margin-bottom: 10px;
+}
